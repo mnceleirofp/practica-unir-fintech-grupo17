@@ -8,14 +8,15 @@ Los comandos del Makefile funcionarán en Linux y MacOS. En caso de usar Windows
 
 ## Ejecución
 
-python3 main.py <filename> <dup>
+python3 main.py <filename> <dup> <order> 
   filename: **ruta** al fichero que contiene la lista de palabras, una por línea
   dup: **yes|no**, yes para eliminar palabras duplicadas, no para mantener la lista
+  order: **asc|desc**, asc para ordenar ascendente, desc para ordenar descendente
 
 ## Ejecución de prueba
 
 ```bash
-python3 main.py words.txt yes
+python3 main.py words.txt yes asc|desc
 ```
 
 Salida esperada (si no existe words.txt):
